@@ -1,5 +1,3 @@
-# How to help the development of the new calendar feature
-
 Check out the ``feature/user_calendar`` of this repository first.
 
 ## Launch Radicale (2+)
